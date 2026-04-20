@@ -1,0 +1,39 @@
+body{
+    background-image: url("https://cdn.pixabay.com/photo/2016/10/16/23/20/minecraft-1746541_1280.jpg");
+    background-size: cover;
+
+}
+p{
+    font-size: 20px;
+    color: rgb(0, 8, 255);
+    text-align: center;
+    border: 2px solid black;
+}
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    color: rgb(0, 255, 221);
+}
+th, td{
+    border: 2px solid rgb(85, 255, 0);
+    padding: 10px;
+    text-align: center;
+    border: 2px solid black;
+}
+h1{
+    color: rgb(255, 0, 0);
+    text-align: center;
+    border: 2px solid black;
+}
+h2{
+    color: rgb(255, 0, 0);
+    text-align: center;
+    border: 2px solid black;
+}
+a{
+    color: rgb(55, 255, 0);
+    text-align: center;
+    border: 2px solid black;
+    font-size: 20px;
+}
